@@ -112,6 +112,7 @@ configuration:
          - dotnet-renovate-bot
          - aspnetcore-docs-bot[bot]
          - dotnet-release-bot[bot]
+         - efcore-docs-bot[bot]
       autoSignMsftEmployee: true
       signRepos:
       - repoName: cla-approvers-intel
